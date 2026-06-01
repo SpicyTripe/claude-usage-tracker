@@ -1,0 +1,9 @@
+{
+  "name": "claude-usage-tracker",
+  "description": "Track Claude Code token usage and estimated costs from local JSONL session transcripts. Supports date ranges, per-model breakdowns, and JSON output.",
+  "author": {
+    "name": "why"
+  },
+  "version": "1.0.0",
+  "license": "MIT"
+}
